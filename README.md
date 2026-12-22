@@ -14,13 +14,19 @@ Aplikasi berbasis web untuk mengelola data pelanggan dan pemesanan layanan perce
 * **Build Tool:** Maven
 
 ## Fitur Utama
-* Halaman Login
-* Manajemen Data Pelanggan (`pelanggan.html`)
-* Manajemen Data Pesanan Cetak & Desain (`pesanan.html`)
-* Dashboard Utama (`index.html`)
+* **Autentikasi Pengguna:** Halaman login untuk akses sistem (`login.html`).
+* **Dashboard Utama:** Ringkasan dan navigasi utama manajemen percetakan (`index.html`).
+* **Manajemen Data Pelanggan:** Tambah, lihat, ubah, dan hapus data pelanggan (`pelanggan.html`).
+* **Manajemen Pemesanan Layanan (Cetak & Desain):** Pengelolaan transaksi pesanan yang terintegrasi dengan data pelanggan dan kategori layanan cetak maupun desain (`pesanan.html`).
+
+## Struktur Entitas / Model (OOP & Database)
+1. **Pelanggan:** Menyimpan informasi identitas dan kontak pelanggan.
+2. **Pesanan:** Menyimpan transaksi pemesanan yang berelasi dengan pelanggan dan layanan.
+3. **Layanan (Superclass):** Entitas induk untuk jenis layanan percetakan.
+4. **Cetak (Subclass):** Entitas turunan layanan khusus kebutuhan cetak.
+5. **Desain (Subclass):** Entitas turunan layanan khusus jasa desain.
 
 ## Cara Menjalankan Proyek Secara Lokal (Localhost)
-
 ### 1. Persiapan Database
 1. Buka aplikasi **XAMPP**, lalu klik **Start** pada modul **Apache** dan **MySQL**.
 2. Buka browser dan akses `http://localhost/phpmyadmin`.
